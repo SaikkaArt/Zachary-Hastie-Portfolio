@@ -1,0 +1,16 @@
+﻿Log file produced by: Storyboard Pro (StoryboardPro.exe) version 24.0.1 build 23015 2024-07-17 12:04:32
+﻿2025-04-19 04:05:33;ACTION;Start Closing project
+﻿  2025-04-19 04:05:33;Delete;C:/Users/Zachary/Downloads/neww/neww.sboard.lock; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/AppData/Local/Temp/ToonBoomSessionTempDir/14292/elements/1.d; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/AppData/Local/Temp/ToonBoomSessionTempDir/14292/elements/1.e; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/AppData/Local/Temp/ToonBoomSessionTempDir/14292/elements; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/AppData/Local/Temp/ToonBoomSessionTempDir/14292/palette-library; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/AppData/Local/Temp/ToonBoomSessionTempDir/14292; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/audio; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/environments/Digital; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/environments; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/frames; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/jobs/Digital; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/jobs; OK 
+﻿  2025-04-19 04:05:36;Delete;C:/Users/Zachary/Downloads/neww/logs/20250419-040439_desktop-irh9c24_Zachary.log; ===> FAIL <==== 
+﻿2025-04-19 04:05:36;ACTION;End Closing project
