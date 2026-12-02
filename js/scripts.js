@@ -74,3 +74,28 @@ document.querySelectorAll('.work-frame.carousel').forEach(function(c){
   }
   c.appendChild(d);
 });
+
+(function(){
+  function cmd(frame, fn){
+    frame.contentWindow.postMessage(JSON.stringify({event:'command', func:fn, args:''}), '*');
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      cmd(e.target, e.isIntersecting ? 'playVideo' : 'pauseVideo');
+    });
+  }, {threshold:0.6});
+  document.querySelectorAll('.rig-video iframe').forEach(function(f){ io.observe(f); });
+})();
+
+/* Keep the current page highlighted in the sidebar */
+(function () {
+  function markCurrentPage() {
+    var current = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
+    document.querySelectorAll('#sideNav .navbar-nav > .nav-item > .nav-link').forEach(function (a) {
+      var target = (a.getAttribute('href') || '').replace(/\.html$/, '');
+      a.classList.toggle('active', target === current);
+    });
+  }
+  markCurrentPage();
+  document.body.addEventListener('activate.bs.scrollspy', markCurrentPage);
+})();
